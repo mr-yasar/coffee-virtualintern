@@ -1,7 +1,7 @@
 @echo off
 title Push Coffee Rating App to GitHub
 echo ===================================================
-echo   AROMA LOUNGE - AUTOMATED GIT PUSH SCRIPT
+echo   SATHAYABAMA ELITE CAFE - AUTOMATED GIT PUSH SCRIPT
 echo ===================================================
 echo.
 

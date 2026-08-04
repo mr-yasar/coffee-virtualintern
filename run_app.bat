@@ -1,7 +1,7 @@
 run_app.bat@echo off
-title Aroma Lounge Startup Script
+title SATHAYABAMA ELITE CAFE Startup Script
 echo ===================================================
-echo   AROMA LOUNGE - AUTOMATED SETUP AND STARTUP
+echo   SATHAYABAMA ELITE CAFE - AUTOMATED SETUP AND STARTUP
 echo ===================================================
 echo.
 
@@ -56,7 +56,7 @@ start http://127.0.0.1:5000
 echo.
 
 :: 6. Run the Flask Server
-echo [4/4] Starting the Aroma Lounge backend server...
+echo [4/4] Starting the SATHAYABAMA ELITE CAFE backend server...
 echo Access the site at http://127.0.0.1:5000
 echo Press Ctrl+C in this window to stop the server.
 echo ===================================================

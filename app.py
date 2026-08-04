@@ -270,7 +270,7 @@ def git_push_on_startup():
         return
         
     print("\n" + "="*50)
-    print("   AROMA LOUNGE - AUTOMATIC GIT PUSH INITIALIZATION")
+    print("   SATHAYABAMA ELITE CAFE - AUTOMATIC GIT PUSH INITIALIZATION")
     print("="*50)
     try:
         # Check if git is initialized

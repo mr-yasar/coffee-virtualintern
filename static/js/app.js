@@ -1,5 +1,5 @@
 /**
- * AROMA LOUNGE - CLIENT SIDE APP LOGIC
+ * SATHAYABAMA ELITE CAFE - CLIENT SIDE APP LOGIC
  */
 
 document.addEventListener('DOMContentLoaded', () => {
