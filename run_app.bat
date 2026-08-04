@@ -1,4 +1,4 @@
-@echo off
+run_app.bat@echo off
 title Aroma Lounge Startup Script
 echo ===================================================
 echo   AROMA LOUNGE - AUTOMATED SETUP AND STARTUP
