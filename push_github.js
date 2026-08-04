@@ -83,7 +83,7 @@ async function pushFile(filePath) {
 
 async function main() {
   console.log('\n==================================================');
-  console.log('   AROMA LOUNGE - GITHUB UPLOAD VIA API');
+  console.log('   SATHAYABAMA ELITE CAFE - GITHUB UPLOAD VIA API');
   console.log('==================================================\n');
 
   // Check repo access
