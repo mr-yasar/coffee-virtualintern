@@ -1,7 +1,7 @@
 @echo off
 title Push Coffee Rating App to GitHub
 echo ===================================================
-echo   AROMA LOUNGE - AUTOMATED GIT PUSH SCRIPT
+echo   SATHYABAMA CAFE - AUTOMATED GIT PUSH SCRIPT
 echo ===================================================
 echo.
 
@@ -34,7 +34,7 @@ git add .
 
 :: 5. Create initial commit
 echo [4/5] Creating commit...
-git commit -m "Initial commit: Premium Coffee Rating Application with Flask, SQLite database, and glassmorphic UI."
+git commit -m "feat: MERN Upgrade - Sathyabama Cafe Smart Campus Coffee System with Real-Time Orders and Table Reservations"
 
 :: 6. Rename branch and push
 echo [5/5] Pushing to GitHub (main branch)...

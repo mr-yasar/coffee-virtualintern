@@ -9,7 +9,7 @@ export default function Navbar({ activeTab, setActiveTab, onCartOpen, activeOrde
       <div className="header-logo" style={{ cursor: 'pointer', margin: 0 }} onClick={() => setActiveTab('menu')}>
         <i className="fa-solid fa-mug-hot" style={{ fontSize: '1.8rem' }}></i>
         <h2 style={{ fontSize: '1.6rem', margin: 0, background: 'linear-gradient(135deg, #ffffff 0%, var(--primary) 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
-          Aroma Lounge
+          Sathyabama Cafe
         </h2>
       </div>
 

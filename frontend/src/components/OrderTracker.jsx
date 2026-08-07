@@ -114,7 +114,7 @@ export default function OrderTracker({ orderId, showToast }) {
         {!isCancelled && order.status === 'Pending' && <p>☕ Order received. Waiting for the campus barista to accept.</p>}
         {!isCancelled && order.status === 'Preparing' && <p>🔥 Grinding beans and steaming milk. Your coffee is brewing!</p>}
         {!isCancelled && order.status === 'Ready' && <p style={{ color: 'var(--accent-green)', fontWeight: 'bold' }}>🎉 Coffee ready! Head to the counter to pick up your hot cup.</p>}
-        {!isCancelled && order.status === 'Completed' && <p>✅ Order complete. Thank you for using Aroma Lounge!</p>}
+        {!isCancelled && order.status === 'Completed' && <p>✅ Order complete. Thank you for using Sathyabama Cafe!</p>}
       </div>
 
       <div className="tracker-details">

@@ -79,7 +79,7 @@ const PORT = parseInt(process.env.PORT) || 5000;
 server.listen(PORT, () => {
   console.log('');
   console.log('==================================================');
-  console.log(`  ☕ Aroma Lounge Backend running on port ${PORT}`);
+  console.log(`  ☕ Sathyabama Cafe Backend running on port ${PORT}`);
   console.log(`  Mode: ${global.dbConnected ? '🍃 MongoDB Connected' : '💾 In-Memory Demo Mode'}`);
   console.log(`  API: http://localhost:${PORT}/api/status`);
   console.log('==================================================');

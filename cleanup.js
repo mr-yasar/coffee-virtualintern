@@ -19,7 +19,7 @@ const DIRS_TO_DELETE = [
 ];
 
 console.log('\n==================================================');
-console.log('   AROMA LOUNGE - LEGACY FLASK CLEANUP SCRIPT');
+console.log('   SATHYABAMA CAFE - LEGACY FLASK CLEANUP SCRIPT');
 console.log('==================================================\n');
 
 // Delete files

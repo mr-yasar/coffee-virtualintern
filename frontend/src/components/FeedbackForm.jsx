@@ -50,7 +50,7 @@ export default function FeedbackForm({ showToast }) {
       <div className="tracker-header">
         <h2 style={{ color: 'var(--primary)' }}>Contact & Feedback</h2>
         <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>
-          Have suggestions for Aroma Lounge? Send us your thoughts or ask a question directly to our team.
+          Have suggestions for Sathyabama Cafe? Send us your thoughts or ask a question directly to our team.
         </p>
       </div>
 

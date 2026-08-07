@@ -19,7 +19,7 @@ export default function MenuSection({ coffees, loading, filters, setFilters, onV
       <header className="app-header">
         <div className="header-logo">
           <i className="fa-solid fa-mug-hot"></i>
-          <h1>Aroma Lounge</h1>
+          <h1>Sathyabama Cafe</h1>
         </div>
         <p className="header-subtitle">Pre-order premium campus blends, book tables, and skip the coffee queue.</p>
       </header>

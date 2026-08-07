@@ -10,7 +10,7 @@ const connectDB = async () => {
   } catch (error) {
     console.log('--------------------------------------------------');
     console.log(`⚠️  MongoDB connection failed: ${error.message}`);
-    console.log('🚀 Aroma Lounge is running in DEMO IN-MEMORY mode.');
+    console.log('🚀 Sathyabama Cafe is running in DEMO IN-MEMORY mode.');
     console.log('   All data changes will be saved in memory.');
     console.log('--------------------------------------------------');
     global.dbConnected = false;

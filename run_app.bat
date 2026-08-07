@@ -1,10 +1,10 @@
 @echo off
-title Aroma Lounge - Smart Campus Coffee System
+title Sathyabama Cafe - Smart Campus Coffee System
 color 0A
 
 echo.
 echo =====================================================
-echo    AROMA LOUNGE - MERN STACK STARTUP
+echo    SATHYABAMA CAFE - MERN STACK STARTUP
 echo    Smart Campus Coffee Management System
 echo =====================================================
 echo.
@@ -44,7 +44,7 @@ echo.
 
 :: Start Backend Server
 echo [3/4] Starting Backend Server on port 3001...
-start "Aroma Lounge - Backend (port 3001)" cmd /k "cd /d %~dp0 && npm run dev-backend"
+start "Sathyabama Cafe - Backend (port 3001)" cmd /k "cd /d %~dp0 && npm run dev-backend"
 echo     Backend window opened.
 echo.
 
@@ -53,7 +53,7 @@ timeout /t 4 >nul
 
 :: Start Frontend Server
 echo [4/4] Starting Frontend Server on port 5173...
-start "Aroma Lounge - Frontend (port 5173)" cmd /k "cd /d %~dp0 && npm run dev-frontend"
+start "Sathyabama Cafe - Frontend (port 5173)" cmd /k "cd /d %~dp0 && npm run dev-frontend"
 echo     Frontend window opened.
 echo.
 
